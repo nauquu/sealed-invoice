@@ -1,0 +1,10 @@
+node_modules/
+artifacts/
+cache/
+coverage/
+frontend/node_modules/
+frontend/dist/
+.deployer-key
+.env
+*.tsbuildinfo
+docs/media-generation-*

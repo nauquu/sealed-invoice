@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:11,877
+Pay your suppliers and your team on chain, without publishing how much. This is Sealed Invoice, confidential B2B payments and payroll on BNB Smart Chain, powered by Zama F H E.
+
+2
+00:00:12,477 --> 00:00:24,331
+On a public chain, every invoice payment is searchable forever. Competitors see your supplier pricing. Everyone sees every salary. Businesses will not move payroll on chain while amounts are public.
+
+3
+00:00:24,931 --> 00:00:34,927
+With Sealed Invoice, the amount is encrypted in the browser and stored as an F H E ciphertext. The reference and due date are public for accounting. The number never is.
+
+4
+00:00:35,527 --> 00:00:48,995
+The vault checks balance greater than or equal to amount entirely under encryption. If funds are insufficient, it transfers exactly zero and records an encrypted outcome flag. No revert, because a revert would leak the comparison.
+
+5
+00:00:49,595 --> 00:01:03,979
+Payroll is one batch transaction. Each salary stays sealed, each is independently checked against the remaining encrypted balance. Our sandbox already paid a design invoice and a two person payroll batch on B S C testnet.
+
+6
+00:01:04,579 --> 00:01:15,969
+Privacy does not mean no audit. The payer or payee grants an auditor a viewing key for a single invoice. That auditor decrypts that amount and outcome. Every other invoice and balance stays sealed.
+
+7
+00:01:16,569 --> 00:01:28,701
+Try the live demo, shield test tokens, issue a sealed invoice, and run a payroll batch in two minutes. Sealed Invoice, built for the B N B Privacy Hackathon, AnomaPay track.

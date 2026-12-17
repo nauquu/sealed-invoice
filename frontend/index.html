@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sealed Invoice — confidential B2B payments & payroll on BNB Chain</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <div class="logo">🧾</div>
+        <div>
+          <h1>Sealed <span>Invoice</span></h1>
+          <p>Confidential B2B payments &amp; payroll · amounts FHE-encrypted with Zama on BNB Smart Chain testnet</p>
+        </div>
+      </div>
+      <button id="connectBtn" class="primary">Connect wallet</button>
+    </header>
+
+    <section class="hero">
+      <h2>Pay suppliers and salaries on-chain. Nobody sees how much.</h2>
+      <p>
+        Invoice amounts are FHE ciphertexts. The vault checks <strong>balance ≥ amount under encryption</strong> —
+        insufficient funds transfer zero without leaking the comparison. Auditors get a
+        <strong>viewing key for one invoice at a time</strong>, never your whole ledger.
+      </p>
+      <div class="steps">
+        <div><b>1</b> Shield mUSDT → encrypted balance</div>
+        <div><b>2</b> Issue invoice (amount sealed)</div>
+        <div><b>3</b> Pay singly or payroll batch</div>
+        <div><b>4</b> Grant auditor a viewing key</div>
+      </div>
+      <p class="faucet-line">⛽ Need testnet gas? <a href="https://ghostchain.io/faucet/bnb-testnet/" target="_blank" rel="noreferrer">GHOST faucet</a> (0.01 tBNB/day) or the <a href="https://www.bnbchain.org/en/testnet-faucet" target="_blank" rel="noreferrer">official BNB Chain faucet</a>. The seeded sandbox below already has real encrypted invoices on-chain — no wallet needed to inspect them.</p>
+    </section>
+
+    <div id="status" class="status hidden"></div>
+
+    <main>
+      <section class="card">
+        <h3>Company wallet</h3>
+        <div id="walletInfo" class="muted">Connect a wallet on BSC testnet (chain 97) to shield funds and pay invoices.</div>
+        <div class="row">
+          <button id="faucetBtn" disabled>Get 10,000 mUSDT (faucet)</button>
+          <button id="shieldBtn" disabled>Shield 10,000 → encrypted balance</button>
+          <button id="balanceBtn" disabled>Decrypt my balance</button>
+        </div>
+        <div id="balanceInfo" class="mono"></div>
+      </section>
+
+      <section class="card">
+        <div class="row space"><h3>Invoices</h3><button id="refreshBtn">Refresh</button></div>
+        <div id="invoiceList" class="muted">Loading on-chain invoices…</div>
+        <p class="muted small">Amounts show as 🔒 sealed — only payer, payee, and granted auditors can decrypt. Select open invoices you issued, then run a payroll batch.</p>
+        <div class="row">
+          <button id="batchBtn" class="primary" disabled>Run payroll batch (selected)</button>
+          <span id="batchInfo" class="muted"></span>
+        </div>
+      </section>
+
+      <section class="card">
+        <h3>Issue a new invoice</h3>
+        <div class="row wrap">
+          <input id="invPayee" placeholder="Payee address 0x…" size="44" />
+          <input id="invRef" placeholder="Reference, e.g. INV-2026-0060 · Hosting" size="36" />
+          <input id="invAmount" type="number" placeholder="Amount (sealed)" min="1" />
+          <button id="createBtn" class="primary" disabled>Issue sealed invoice</button>
+        </div>
+        <h3 style="margin-top:1.2rem">Auditor viewing key</h3>
+        <div class="row wrap">
+          <input id="auditId" type="number" placeholder="Invoice #" min="0" />
+          <input id="auditAddr" placeholder="Auditor address 0x…" size="44" />
+          <button id="auditBtn" disabled>Grant viewing key</button>
+          <button id="decryptBtn" disabled>Decrypt invoice amount (if authorized)</button>
+        </div>
+        <div id="auditInfo" class="mono"></div>
+      </section>
+    </main>
+
+    <footer>
+      <span id="contractLinks" class="mono"></span>
+      <p>Testnet only · mock tokens, no real funds · Built with the Zama Protocol (fhEVM) for the BNB Privacy Hackathon, AnomaPay track.</p>
+    </footer>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

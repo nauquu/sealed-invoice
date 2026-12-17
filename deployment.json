@@ -1,0 +1,45 @@
+{
+  "chainId": 97,
+  "rpc": "https://bsc-testnet.bnbchain.org",
+  "company": "0x75EDF21d2310787f5dee7B51A02189daA7e1bB2c",
+  "mockUsdt": "0x9dc71c5c38ae79dda62614cb405703c070ad460b",
+  "vault": "0xf3192cda4f503f4333fa4f858c28a5880ba36b0c",
+  "auditor": "0xF40759c1BFe40f712A83940eE492e300817d0e1a",
+  "payees": [
+    {
+      "label": "Alice (design studio)",
+      "address": "0xa96A0CeD4eA9b2B52b77bD0d6Fdb6408F9489081"
+    },
+    {
+      "label": "Bob (engineering)",
+      "address": "0x526D4C48eE8E5C0664F1A0Bd9df3847516449ed5"
+    },
+    {
+      "label": "Carol (operations)",
+      "address": "0x2e1e602ea913CC8000a2Aa01E44c159086B2FA76"
+    },
+    {
+      "label": "Dave (consulting)",
+      "address": "0xd0Ef4991E320E5b672f9F03F6110c9F6e6922724"
+    }
+  ],
+  "seedInvoiceIds": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "txs": {
+    "deploy:MockUSDT": "0x9b676d6a9b46a0a95d3936a539440cb4a7e182242b92ec3df15488b22448b67f",
+    "deploy:SealedInvoiceVault": "0x940e6c2338e4fc44a7abab5d14ebe612bac771fbd12a8e76fa2a57e497625b52",
+    "seed:shield": "0x2f57a4f19b35fc7bfc7ff3612261bf7b4c5a4d1268dd33b9372b1496eb606c46",
+    "seed:createInvoice:0": "0x688b0a5e021feb4704bdfa3b2aba0d6ea4e3ae8c728b28495cde5b62f765b823",
+    "seed:createInvoice:1": "0x59449b440ab4c1944a1232774f266f762a5da9ae3ad9424d57666bf6c66ba4f0",
+    "seed:createInvoice:2": "0xe11615c2ab485cc9ce2ac14584906f3ce6f487d8dd8f33dc84b677002a527a41",
+    "seed:createInvoice:3": "0xe8791d81c38efdf6e4e18ee8c60435a91cac476fdcf498b600e68625f033d377",
+    "seed:payInvoice:0": "0x9f3bf2f75335aa9b631de3a5a4828039706cc1364d0ac9e6bd3716eac9f2ef84",
+    "seed:payPayrollBatch": "0xf4c2a489f9cc65bdc3bb2a5a9cdb365f48cd6726c6222456a04e47c6819827b0",
+    "seed:grantViewingKey:0": "0x29b3e17c39ab396f593b5e4169f691ccd4c314281317a2b25745f6015c98e12c"
+  },
+  "deployedAt": "2026-12-17T03:02:43.375Z"
+}
